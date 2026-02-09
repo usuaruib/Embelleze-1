@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Instituto Embelleze Cascavel - Transforme sua Paixão em Profissão</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#E91E63', // Rosa Embelleze Oficial
+            secondary: '#2D0B5A', // Roxo Profundo Embelleze
+            dark: '#1A1A1A',
+            accent: '#FDF2F8',
+            footer: '#0A0A0A'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'serif'],
+            sans: ['Montserrat', 'sans-serif'],
+          },
+          backgroundImage: {
+            'brand-gradient': 'linear-gradient(135deg, #E91E63 0%, #2D0B5A 100%)',
+            'soft-pink-gradient': 'linear-gradient(180deg, #FFFFFF 0%, #FFF1F7 100%)',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    
+    body {
+      background-color: #fff;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .glass {
+      background: rgba(255, 255, 255, 0.8);
+      backdrop-filter: blur(15px);
+      -webkit-backdrop-filter: blur(15px);
+      border-bottom: 1px solid rgba(233, 30, 99, 0.1);
+    }
+
+    .text-brand-gradient {
+      background: linear-gradient(135deg, #E91E63, #2D0B5A);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .btn-glow:hover {
+      box-shadow: 0 10px 30px -5px rgba(233, 30, 99, 0.4);
+    }
+
+    .animate-float {
+      animation: float 6s ease-in-out infinite;
+    }
+    
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
+
+    .reveal-anim {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.6s ease-out;
+    }
+
+    .reveal-anim.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Estilo para o cursor/foco de botões */
+    .btn-brand {
+      background: linear-gradient(135deg, #E91E63 0%, #2D0B5A 100%);
+      transition: all 0.3s ease;
+    }
+    .btn-brand:hover {
+      filter: brightness(1.1);
+      transform: translateY(-2px);
+    }
+  </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-white text-gray-900 font-sans">
+  <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
